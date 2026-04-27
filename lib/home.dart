@@ -3,8 +3,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:excel/excel.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
-import 'package:furniture/display_screen.dart';
-import 'package:furniture/dsplay_local_screen.dart';
+import 'package:Excel_file/display_screen.dart';
+ import 'package:Excel_file/dsplay_local_screen.dart';
 
 // 🔥 فحص الإنترنت الحقيقي
 Future<bool> hasInternet() async {
@@ -71,11 +71,11 @@ class HomeScreen extends StatelessWidget {
         }
       }
 
-      // 🔥 تحقق من الإنترنت
+      //   تحقق من الإنترنت
       bool online = await hasInternet();
 
       if (!online) {
-        // ❌ بدون إنترنت → عرض محلي
+        //   بدون إنترنت → عرض محلي
         Navigator.push(
           context,
           MaterialPageRoute(
